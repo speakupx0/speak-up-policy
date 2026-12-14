@@ -1,40 +1,69 @@
-# Speak Up – Privacy Policy
+# Speak Up Privacy Policy
 
-**Effective:** 9 November 2026
-**Contact:** speakupx0@gmail.com
+Effective date: 14 December 2026
 
-Speak Up helps people raise awareness of civic issues in their area and see which authority is responsible. It does not send anything to authorities. This policy explains what the app collects, how it is shown, and who can see it.
+Speak Up is a free, non-profit app for India that helps people raise awareness of local civic problems and see which authority is responsible. It is run by an individual developer and listed on Google Play as "Speak Up App". Contact: speakupx0@gmail.com
 
-## What we collect
-- **Photo:** taken with your camera and processed on your device to blur faces and detect number plates. You review it before continuing. The photo is not uploaded to our servers. If you choose to share the photo after posting, the blurred photo is handed to the app you pick, and a temporary copy stays in the app's private storage on your phone until the next share replaces it or you clear the app's data.
-- **Location:** your device location, or the point you choose on the map, saved with a post.
-- **Post details:** category, authority, area name, time and status.
-- **Anonymous ID:** the app signs you in anonymously. A random ID is linked to your public posts, your "Me too" votes and the posts you report. We do not ask for your name, email or phone number.
-- **Feedback:** the type and message you send from the feedback screen. It is not linked to your anonymous ID.
-- **Note (optional):** free text you can add to a post. It is shown to other app users with the post. Please do not include names or contact details.
+Speak Up is not affiliated with any government body or authority. It does not send posts, photos or any other information to any authority. The authority shown on a post is only a label.
+
+## In short
+
+- You do not need a name, email address or phone number.
+- The photo you post, with its category, authority label, area, exact location and optional note, is shown to all users of the app.
+- Automatic blurring of faces and number plates can miss some. Always review your photo and draw boxes over anything still visible.
+
+## What we collect and why
+
+**Photos.** When you take a photo, the app blurs faces and Indian number plates on your phone using Google ML Kit, which runs on the device. You then review the photo and can black out more. The app re-encodes the photo, which removes hidden data such as GPS tags. When you post, a full-size photo (longest side 1024 pixels) and a small thumbnail are uploaded to Cloud Storage for Firebase, in Mumbai, India. They are shown to all app users until the post is deleted. Inside the app photos are view-only: there is no save or share button for other people's photos. We cannot prevent screenshots.
+
+**Location.** The app uses your phone's location, or a pin you place on the map, to set where the problem is. The exact coordinates are saved with the post and can be read by other users. They also appear in the map link if a post is shared.
+
+**Place search.** Text you type into the map search is sent to your phone's geocoder and to the Photon search service (operated by komoot, using OpenStreetMap data) to show suggestions. Your phone's geocoder may send the text or coordinates to your device provider. We also send an approximate map centre, rounded to about 1 km, to Photon. No user ID or photo is sent. The map itself uses OpenStreetMap tiles, so their servers receive your IP address and the area you view.
+
+**Post details.** Category, authority label, area name, optional note (up to 280 characters), time, status and "Me too" count. Please do not put names, phone numbers or email addresses in your note.
+
+**Anonymous ID.** The app signs you in anonymously with Firebase Authentication. This random ID is linked to your posts, your "Me too" votes and the posts you flag. It is stored with each post and may be visible to other app users in the post data. It is not your name. If you reinstall the app you get a new ID.
+
+**Feedback.** If you send feedback in the app, we receive the message and its type. It is not linked to your anonymous ID.
+
+We do not collect your name, email address, phone number, contacts or advertising ID. We show no ads, use no analytics and do not sell data.
 
 ## How posts are shown
-- **Public posts:** other app users can see the category, authority, area, note (if you add one), time, status and vote count. The exact coordinates are saved with the post and can be read by other app users, for example through the map link when a post is shared.
+
+Posts are visible to all users of the app. A post shows the photo, category, authority label, area, time, status, note and "Me too" count. The ID stored with your post lets you delete it later.
 
 ## Sharing
-When you tap Share on a post, the post text (category, area, note, authority and a map link with the post's coordinates) is handed to the app you choose, such as WhatsApp or X. After you post, you can also choose to share your reviewed, blurred photo together with that text. We do not control what the receiving app does with what you share. Automatic blurring can miss faces and number plates, so check the photo before you share it.
+
+After posting you can choose to share your post. The text, a map link and, if you choose, your blurred photo go to the app you pick. We do not control that app. A temporary copy of the photo stays in the app's private storage until the next share replaces it or you clear the app's data. Automatic blurring can miss faces and number plates, including plates that are green, small, angled or dark.
 
 ## Services we use
-- **Google Firebase** (Authentication and Cloud Firestore) stores the data above.
-- **Google ML Kit** detects faces and text on your device. Photos are not sent for this.
-- **Device geocoding** turns coordinates into an area name using your phone's own service, which may send the coordinates to your device provider.
-- **OpenStreetMap** supplies the map tiles. Its servers receive your IP address and the map area you view.
 
-We do not sell your data, and the app does not use advertising or analytics services.
+Google Firebase (Authentication, Cloud Firestore and Cloud Storage), Google ML Kit (on your device), your phone's geocoder, the Photon search service, and OpenStreetMap map tiles. The developer can view the stored data through the Firebase console.
 
-## Keeping and deleting data
-Public posts stay until you delete them (post menu → Delete) or an administrator removes them. Because sign-in is anonymous, uninstalling the app or clearing its data removes your ability to delete your older posts. Email us with the post details and we will remove it.
+## Keeping and deleting your data
+
+Posts stay until you delete them or an administrator removes them. You can delete your own post from its menu. This deletes the post and, as far as we can, its photos. If you reinstall the app you can no longer delete older posts from the app. To ask for removal, email speakupx0@gmail.com with the details of the post. Posts that break the rules may be removed.
 
 ## Permissions
-The app asks for camera access to take photos for your post and location access to attach a location to posts.
+
+Camera, to take photos. Location, to place your post.
+
+## Safety rules
+
+Post only what you saw. Name the authority, never individuals. Other users can flag posts, and we may remove posts that break the rules.
 
 ## Children
-Speak Up is not directed at children under 13.
+
+Speak Up is not directed at children under 18.
+
+## Security
+
+Data is sent over encrypted connections. No system is completely secure.
 
 ## Changes
+
 We may update this policy and will change the effective date above when we do.
+
+## Contact
+
+speakupx0@gmail.com
