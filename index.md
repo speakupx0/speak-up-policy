@@ -1,6 +1,6 @@
 # Speak Up Privacy Policy
 
-Effective date: 23 December 2026
+Effective date: 26 December 2026
 
 Speak Up is a free, non-profit app for India that helps people raise awareness of local civic problems and see which authority is responsible. It is run by an individual developer and published on Google Play under the developer name “Speak Up App”. Contact: speakupx0@gmail.com
 
@@ -42,7 +42,7 @@ Google Firebase (Authentication, Cloud Firestore and Cloud Storage), Google ML K
 
 ## Keeping and deleting your data
 
-Posts stay until you delete them or an administrator removes them. To delete your own post, open the post’s menu in the app and choose Delete. This deletes the post (photo, thumbnail, location, note and category) and, as far as we can, its photos. Your anonymous ID is deleted with it. “Me too” votes and flags are removed when the post is removed.
+Posts stay until you delete them or an administrator removes them. To delete your own post, open the post’s menu in the app and choose Delete. This deletes the post, including its location, note, category and the anonymous ID stored in it, and the app also tries to delete its photo and thumbnail. “Me too” votes and flags are not removed automatically. They stay linked to the post’s ID and an anonymous ID. To ask for their removal, email speakupx0@gmail.com with the details of the post.
 
 If you reinstall the app you can no longer delete older posts from the app. To ask for removal, email speakupx0@gmail.com with the details of the post, and we will remove it. Feedback messages can be deleted on request by email. Posts that break the rules may be removed.
 
