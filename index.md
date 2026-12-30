@@ -64,15 +64,14 @@ When we become aware of CSAM or CSAE, we remove the content and report it to the
 
 Child safety point of contact: speakupx0@gmail.com
 
-## Child safety standards
+## Complaints and Grievance Officer
 
-Speak Up prohibits child sexual abuse and exploitation (CSAE). You must not post, share or request child sexual abuse material (CSAM), sexualise children in any way, or use the app to contact, groom or endanger a child.
+Grievance Officer: Sukomal Das
+Email: speakupx0@gmail.com
 
-To report a concern, use “Report this post” in a post’s menu, use Send feedback in the app, or email speakupx0@gmail.com.
+To complain about a post or anything else in Speak Up, use “Report this post” in the post’s menu or email the Grievance Officer. Please tell us the post’s category, area and date, and what is wrong.
 
-When we become aware of CSAM or CSAE, we remove the content and report it to the authorities as the law requires, including through India’s National Cyber Crime Reporting Portal (https://cybercrime.gov.in).
-
-Child safety point of contact: speakupx0@gmail.com
+We acknowledge complaints within 24 hours and resolve them within 7 days, or sooner where the law requires. If you are not satisfied, you can appeal to the Grievance Appellate Committee (https://gac.gov.in) within 30 days.
 
 ## Children
 
