@@ -1,6 +1,6 @@
 # Speak Up Privacy Policy
 
-Effective date: 28 December 2026
+Effective date: 30 December 2026
 
 Speak Up is a free, non-profit app for India that helps people raise awareness of local civic problems and see which authority is responsible. It is run by an individual developer and published on Google Play under the developer name “Speak Up App”. Contact: speakupx0@gmail.com
 
@@ -53,6 +53,16 @@ Camera, to take photos. Location, to place your post.
 ## Safety rules
 
 Post only what you saw. Name the authority, never individuals. Do not post nudity, sexual content or graphic violence. Other users can flag posts, and we may remove posts that break the rules. By posting you agree to these rules.
+
+## Child safety standards
+
+Speak Up prohibits child sexual abuse and exploitation (CSAE). You must not post, share or request child sexual abuse material (CSAM), sexualise children in any way, or use the app to contact, groom or endanger a child.
+
+To report a concern, use “Report this post” in a post’s menu, use Send feedback in the app, or email speakupx0@gmail.com.
+
+When we become aware of CSAM or CSAE, we remove the content and report it to the authorities as the law requires, including through India’s National Cyber Crime Reporting Portal (https://cybercrime.gov.in).
+
+Child safety point of contact: speakupx0@gmail.com
 
 ## Child safety standards
 
