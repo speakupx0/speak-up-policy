@@ -66,7 +66,7 @@ Child safety point of contact: speakupx0@gmail.com
 
 ## Complaints and Grievance Officer
 
-Grievance Officer: Sukomal Das
+Grievance Officer: Sukomal Das  
 Email: speakupx0@gmail.com
 
 To complain about a post or anything else in Speak Up, use “Report this post” in the post’s menu or email the Grievance Officer. Please tell us the post’s category, area and date, and what is wrong.
